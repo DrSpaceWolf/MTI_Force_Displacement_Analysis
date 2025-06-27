@@ -1,0 +1,28 @@
+# Ignore temporary and backup files
+*.asv
+*.bak
+*.tmp
+*.autosave
+
+# Ignore MATLAB compiled files
+*.mex*
+*.mlappinstall
+*.mlpkginstall
+*.mexa64
+*.mexmaci64
+*.mexw64
+
+# Ignore MATLAB crash dumps
+matlab_crash_dump.*
+
+# Ignore MATLAB Live Editor backup files
+*.mlx~*
+
+# Ignore user/system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore output folders (optional)
+Results/
+example_data/
