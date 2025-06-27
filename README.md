@@ -2,6 +2,14 @@
 
 MATLAB script for analyzing MTI compression data. Outputs Pass/Fail reports, flagged curves, and visual plots.
 The `example_data` folder contains the intended structure with dummy `.dat` files in the 'data' subfolder formatted to match expected test data. These can be used to validate script functionality.
+## Example Data
+
+The `example_data` folder contains two manufacturing orders:
+- **MO31215 1011457 DPS - Pass**: Contains only passing parts.
+- **MO31456 PN1011457 DPS - Fails**: Contains parts with intentional failures.
+
+This data mirrors the expected folder structure required for running the analysis script.
+
 
 
 ## Features
